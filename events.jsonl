@@ -1,0 +1,11 @@
+{"timestamp": "2026-12-03T18:41:11.775863", "event_type": "auth_attempt", "data": {"session_id": "1a8e1195-78b4-46d6-a897-26cf17aa07ea", "ip": "172.20.0.1", "username": "testuser", "password": "admin123"}}
+{"timestamp": "2026-12-03T18:49:28.412535", "event_type": "auth_attempt", "data": {"session_id": "53ffa6bb-2e91-494e-bb58-2c6dcf6ba115", "ip": "172.20.0.1", "username": "testuser", "password": "chirag "}}
+{"timestamp": "2026-12-03T18:50:06.587479", "event_type": "auth_attempt", "data": {"session_id": "54f180cc-36e1-4958-acfd-19cb7a3f0c16", "ip": "172.20.0.1", "username": "testuserhumai", "password": ""}}
+{"timestamp": "2026-12-03T19:36:41.511070", "event_type": "auth_attempt", "data": {"session_id": "713a4f28-4fc4-4a7a-90ca-db0fe04d7dad", "ip": "172.20.0.1", "username": "root", "password": "passlele"}}
+{"timestamp": "2026-12-03T20:03:40.466548", "event_type": "auth_attempt", "data": {"session_id": "7d9a33bb-f765-4fc6-b56a-fff08fa327d8", "ip": "172.20.0.1", "username": "admin", "password": "hitachi"}}
+{"timestamp": "2026-12-04T04:31:06.040469", "event_type": "auth_attempt", "data": {"session_id": "d37b43fa-11df-49ac-8958-441131ccffd2", "ip": "172.20.0.1", "username": "testuser", "password": "admin12345"}}
+{"timestamp": "2026-12-04T04:41:22.967135", "event_type": "auth_attempt", "data": {"session_id": "af3bd94a-9212-4c1b-82b7-d6860bb8fa50", "ip": "172.20.0.1", "username": "chirag", "password": "ahji"}}
+{"timestamp": "2026-12-04T05:59:49.761421", "event_type": "auth_attempt", "data": {"session_id": "8df06506-dee6-4383-902d-693c708b74dc", "ip": "172.20.0.1", "username": "chirag", "password": "chirag ji"}}
+{"timestamp": "2026-12-04T06:06:01.399545", "event_type": "auth_attempt", "data": {"session_id": "e8d960db-3d84-4161-9a74-66ebd2a7249c", "ip": "172.20.0.1", "username": "gaurav", "password": "gaurav"}}
+{"timestamp": "2026-12-04T06:14:38.616346", "event_type": "auth_attempt", "data": {"session_id": "6f46098b-8395-40be-b3c4-893e23505428", "ip": "172.20.0.1", "username": "chirag", "password": "password"}}
+{"timestamp": "2026-12-14T17:49:59.916288", "event_type": "auth_attempt", "data": {"session_id": "083d7dfe-cbbb-470c-8d5f-a682311bfdde", "ip": "172.20.0.1", "username": "chirag", "password": "ha bhai kya huaa"}}
